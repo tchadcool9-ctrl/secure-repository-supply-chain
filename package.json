@@ -33,6 +33,6 @@
     "@biomejs/biome": "2.4.5",
     "@slack/cli-hooks": "^1.2.1",
     "@types/node": "^25.3.3",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.2"
   }
 }
